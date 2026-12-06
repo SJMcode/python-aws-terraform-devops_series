@@ -1,0 +1,10 @@
+venv/
+**/venv/
+.env
+.env.*
+**/.env
+.vscode
+.idea/
+.DS_Store
+**/.terraform/
+*.tfstate*
